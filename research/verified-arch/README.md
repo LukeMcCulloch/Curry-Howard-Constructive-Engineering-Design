@@ -98,7 +98,7 @@ On the saved 16-span witness the derivative lower bound exceeds 0.9585. A change
 
 ## 3. Start with relations while the bounds are wide
 
-The minimal domain store borrows the alias and interval-intersection idea from Luke McCulloch's [sqKanren.py](https://github.com/LukeMcCulloch/feasible-form-parameter-design/blob/master/relational_lsplines/sqKanren.py), especially State.unify. Two names can denote one mutable interval. Narrowing either updates both. This is a small deterministic contractor network with an explicit sweep schedule. It does not import the PhD code or implement general miniKanren search.
+The minimal domain store borrows the alias and interval-intersection idea from my (Luke McCulloch's) [sqKanren.py](https://github.com/LukeMcCulloch/feasible-form-parameter-design/blob/master/relational_lsplines/sqKanren.py), especially State.unify. Two names can denote one mutable interval. Narrowing either updates both. This is a small deterministic contractor network with an explicit sweep schedule. It does not import the PhD code or implement general miniKanren search.
 
 On the positive half branch, start with $x\in[0,1]$ and $z\in[0,100]$. Unify the length-squared variable with the argument in the stiffness relation. Contract forward and backward through
 
