@@ -1,6 +1,6 @@
 # Curry–Howard and Constructive Engineering Design
 
-**A constructive, differentiable, geometrically informed language for the synthesis and verification of physical objects.**
+**A constructive, differentiable, geometrically informed language for the synthesis and verification of physical engineering designs.**
 
 Loosely speaking, I thought of my PhD as a theorem prover or perhaps a typed system for ship hull shape. I am into inverse design, adjoint methods, and reversible computation. Let's explore.
 
