@@ -1,0 +1,17 @@
+spans 16 worst Newton radius 7.695240195196317e-07 minimum transverse derivative bound 0.9585053164775178
+fixed direction comparison 7.562981176107877e-07
+positive fold interval 0.5671838483786 0.56718384837862
+positive fold interval 0.364923272389125 0.364923272389163
+4 Newton inclusion failed on span 0
+8 accepted 1.468967617806348e-05
+16 accepted 7.695240195196317e-07
+32 accepted 4.367657733024001e-08
+rejected control curvature too high
+rejected seam broken C1 join
+rejected radius Newton inclusion failed on span 0
+baseline splits/depth (16, 16)
+first no-split blend 683 /1024, min derivative coefficient 0.0009765630233573572
+uniform normalized displacement bound 0.010421752924227867
+both maps accepted; normalized peak load below 73/200
+Eliminant: (-a**2 + t)*(-b**2 + t)
+pair minimax penalty 1 versus unweighted POD penalty 9
