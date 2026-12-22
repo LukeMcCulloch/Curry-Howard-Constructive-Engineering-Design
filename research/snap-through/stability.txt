@@ -1,0 +1,22 @@
+patch ('.86', '.875', '.1519', '.154', -1) Bernstein coefficients checked 506
+q 1519/10000 u 0 signed k lower bound (display) 0.0004836377916978154
+q 1519/10000 u 1/100 signed k lower bound (display) 0.0001982075441748599
+q 77/500 u 0 signed k lower bound (display) 0.00016373309676500505
+q 77/500 u 1/100 signed k lower bound (display) 0.000849539327250382
+cusp q 3623644290183387687055979/23611832414348226068480000 7247288580366775374111979/47223664828696452136960000
+cusp p 979372583423/2500000000000 3917490333693/10000000000000
+interior |e| lower bound (display) 1.5000536272236716e-05
+V_mm sign 1 coefficients 25
+dX/dd at fixed p sign 1 coefficients 52
+outer solutions: saddles; middle: strict minimum
+patch ('.4', '.425', '1.423', '1.427', 1) Bernstein coefficients checked 506
+q 1423/1000 u 0 signed k lower bound (display) 0.00023071168331245938
+q 1423/1000 u 1/100 signed k lower bound (display) 0.003025940548386008
+q 1427/1000 u 0 signed k lower bound (display) 0.0012602445924163785
+q 1427/1000 u 1/100 signed k lower bound (display) 0.001580176418309884
+cusp q 168071636954080854323563/118059162071741130342400 1680716369540808543235631/1180591620717411303424000
+cusp p 5965781885031/5000000000000 11931563770063/10000000000000
+interior |e| lower bound (display) 2.6978543827098745e-05
+V_mm sign -1 coefficients 25
+dX/dd at fixed p sign 1 coefficients 52
+outer solutions: saddles; middle: strict maximum

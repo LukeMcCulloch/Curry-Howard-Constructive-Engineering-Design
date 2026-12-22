@@ -1,0 +1,9 @@
+squared load I(lo=Fraction(1519, 10000), hi=Fraction(77, 500)) central exclusion leaves 19
+side -1 pieces 4 end signs [-1, 1] physical degree -1
+side 1 pieces 3 end signs [-1, -1] physical degree 0
+d interval I(lo=Fraction(23027825685307, 549755813888000), hi=Fraction(5756956421339, 137438953472000)) p interval I(lo=Fraction(19513218303, 50000000000), hi=Fraction(39026436607, 100000000000)) approx 0.39026436606 0.39026436607
+squared load I(lo=Fraction(1423, 1000), hi=Fraction(1427, 1000)) central exclusion leaves 50
+side -1 pieces 37 end signs [1, 1] physical degree 0
+d interval I(lo=Fraction(-11400152171397, 439804651110400), hi=Fraction(-114001521713921, 4398046511104000)) p interval I(lo=Fraction(14922603823, 12500000000), hi=Fraction(23876166117, 20000000000)) approx 1.19380830584 1.19380830585
+side 1 pieces 32 end signs [-1, 1] physical degree -1
+unsafe division rejected

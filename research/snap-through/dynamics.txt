@@ -1,0 +1,6 @@
+corrupted length series rejected
+zero side force: Y>1 after ramp; energy margin 0.10463551370533793
+p 1.0 crossing time and X (rounded) (114.5, 114.5625, 2.877508675200549, 2.8993277079361572) final error bound 5.21956951549249e-28
+capture center -4.070984 limit distance below 0.00016021759432227335
+p 1.3 crossing time and X (rounded) (42.375, 42.4375, 0.000972005266254675, 0.0010344973790792306) final error bound 3.900049071165296e-29
+capture center -4.383054 limit distance below 0.00012515582914580473
