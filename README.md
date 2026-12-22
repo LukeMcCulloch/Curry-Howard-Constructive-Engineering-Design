@@ -63,7 +63,7 @@ Read each panel by picking a load on the horizontal axis and tracing a vertical 
 
 ## About the research
 
-Loosely speaking, I thought of my PhD as a theorem prover or perhaps a typed system for ship hull shape. I am into inverse design, adjoint methods, and reversible computation. Let's explore.  Oh, and let's not forget B-splines and how their polynomial representation ties into deep roots in computational algebraic geometry and simple symbolic methods.  Let's explore it all.
+Loosely speaking, I thought of my PhD as a theorem prover or perhaps a typed system for ship hull shape. I am into inverse design, adjoint methods, and reversible computation. Oh, and let's not forget B-splines and how their polynomial representation ties into deep roots in computational algebraic geometry and simple symbolic methods.  Let's explore it all.
 
 [The constructive proof is a boat](research/README.md) · [Adjoint certificates](research/adjoint-certificates.md) · [Research experiments](research/experiments.md)
 
